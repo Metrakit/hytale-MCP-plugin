@@ -20,7 +20,11 @@
       "getBlockTypes": false,
       "listBlocks": false,
       "getWorldInfo": false,
-      "getServerInfo": false
+      "getServerInfo": false,
+      "getBlock": false,
+      "breakBlock": false,
+      "scanRegion": false,
+      "getHeightmap": false
     },
     "admins": {
       "listPlayers": true,
@@ -33,8 +37,14 @@
       "getBlockTypes": true,
       "listBlocks": true,
       "getWorldInfo": true,
-      "getServerInfo": true
+      "getServerInfo": true,
+      "getBlock": true,
+      "breakBlock": true,
+      "scanRegion": true,
+      "getHeightmap": true
     },
-    "maxBlocksBatch": 1000
+    "maxBlocksBatch": 1000,
+    "maxScanVolume": 32768,
+    "maxHeightmapSamples": 10000
   }
 }
